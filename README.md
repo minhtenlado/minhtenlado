@@ -1,125 +1,128 @@
 <div align="center">
 
-  <!-- Capsule Render Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=Phan%20Hu%E1%BB%B3nh%20V%C4%83n%20%C4%90%C3%B4&fontSize=42&animation=fadeIn&fontAlignY=38&desc=H%E1%BB%8Dc%20m%C3%A1y%20%E2%80%A2%20Th%E1%BB%8B%20gi%C3%A1c%20m%C3%A1y%20t%C3%ADnh%20%E2%80%A2%20Robot%20t%E1%BB%B1%20h%C3%A0nh%20%E2%80%A2%20L%E1%BA%ADp%20tr%C3%ACnh%20nh%C3%BAng&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+# Phan Huỳnh Văn Đô
 
-  <!-- Animated Typing SVG -->
-  <a href="https://github.com/minhtenlado">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%C4%90am+m%C3%AA+H%E1%BB%8Dc+m%C3%A1y+%26+Deep+Learning;Th%E1%BB%8B+gi%C3%A1c+m%C3%A1y+t%C3%ADnh+%26+H%E1%BB%87+th%E1%BB%91ng+OCR;Robot+t%E1%BB%B1+h%C3%A0nh+%26+L%E1%BA%ADp+tr%ECnh+C%2B%2B+nh%C3%BAng;Edge+AI+%26+T%E1%BB%91i+%C6%B0u+h%C3%B3a+m%C3%B4+h%C3%ACnh" alt="Typing SVG" />
-  </a>
+### Embedded Systems · PCB Design · Edge AI · Robotics
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=minhtenlado&label=L%C6%B0%E1%BB%A3t%20xem%20h%E1%BB%93%20s%C6%A1&color=0e75b6&style=flat-square" alt="Profile Views" />
-  </p>
+**From circuit design and embedded firmware to AI systems deployed on real hardware.**
 
-</div>
+Thiết kế phần cứng, phát triển firmware và xây dựng các hệ thống AI/IoT có thể triển khai trên thiết bị thực tế.
 
----
-
-### 👨‍💻 Giới Thiệu Bản Thân
-
-Kỹ sư và nhà nghiên cứu nhiệt huyết với mục tiêu kết nối các mô hình AI tiên tiến với các hệ thống phần cứng và robot thực tế.
-
-- 🌐 **Website cá nhân**: [phanhuynh.id.vn](https://phanhuynh.id.vn/)
-- 🔭 **Lĩnh vực nghiên cứu**: Học máy (Machine Learning), Thị giác máy tính thời gian thực (Real-Time Computer Vision), Robot tự hành (Autonomous Robotics) và AI trên thiết bị biên (Edge AI).
-- ⚡ **Thế mạnh cốt lõi**:
-  - Mô hình Mạng thần kinh sâu (CNN, CRNN, ResNet, FaceNet, Transformer).
-  - Lập trình hệ thống nhúng & Vi điều khiển (Raspberry Pi, Raspberry Pi Pico W).
-  - Thuật toán định tuyến & Tối ưu hóa (LSRB, Micromouse Pathfinding, PID, Odometry).
-  - Tích hợp IoT & Đồng bộ dữ liệu (MQTT, Firebase, ROS 2, Gazebo).
-- 🌱 **Định hướng hiện tại**: Cơ chế Self-Attention trong trích xuất văn bản (OCR), hệ thống định vị Odometry tốc độ cao cho robot và tối ưu hóa thực thi AI trên phần cứng biên.
-- 💬 **Thảo luận về**: Thị giác máy tính, pipeline PyTorch/TensorFlow, vi điều khiển C++ hoặc kiến trúc AI biên!
-
----
-
-### 👔 Kinh Nghiệm
-
-| Vị Trí | Đơn Vị / Dự Án | Lĩnh Vực | Thời Gian |
-| :--- | :--- | :--- | :--- |
-| **Trưởng Nhóm / AI & Robotics Engineer** | Dự Án Robot Tự Hành & Edge AI | Thuật Toán Di Truyền GA, ROS 2 & Gazebo | 2024 — Hiện tại |
-| **Kỹ Sư Lập Trình Nhúng & C++** | Hệ Thống Vi Điều Khiển Micromouse | Firmware Pico W, ToF Sensors & PID | 2023 — 2024 |
-| **Nghiên Cứu Viên AI / Computer Vision** | Thị Giác Máy Tính & OCR | Deep Learning, PyTorch, FaceNet & CRNN | 2022 — 2023 |
-
----
-
-### 🎓 Học Vấn & Bằng Cấp
-
-- 🎓 **Kỹ Sư IoT và Trí tuệ nhân tạo ứng dụng ** (2022 — 2027)
-- 📜 **Chuyên sâu về Deep Learning**: Mạng thần kinh CNN, GRU RNN, CRNN Self-Attention & Vision Transformer.
-- 📜 **Chuyên sâu về Hệ Thống Nhúng**: Vi điều khiển ARM Cortex-M, Raspberry Pi Pico W, ROS 2 Jazzy & Gazebo Harmonic.
-
----
-
-### 📝 Bài Viết & Dự Án Đóng Góp
-
-- 📌 **[Huấn luyện Robot Mecanum 4 bánh bằng Giải thuật Di truyền (GA) trên ROS 2 Jazzy & Gazebo](https://github.com/minhtenlado/training_ga)**
-- 📌 **[Giải Thuật Rút Gọn Đường Đi LSRB & Bám Tường PID Cho Robot Micromouse](https://github.com/minhtenlado/robot_2026)**
-- 📌 **[Xây Dựng Pipeline OCR Biên Tính Toán Trực Tiếp Trên Raspberry Pi & Firebase](https://github.com/minhtenlado/EDGE_NODE)**
-- 📌 **[Nhận Diện Khuôn Mặt Realtime Bằng FaceNet Vector Embedding & Phân Loại KNN](https://github.com/minhtenlado/face_recognition)**
-
----
-
-### 🛠️ Công Nghệ Sử Dụng
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/Gazebo-FF6F00?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/PlatformIO-F6821F?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-### 🚀 Dự Án Nổi Bật
-
-| Dự án | Mô tả | Công nghệ sử dụng | Repository |
-| :--- | :--- | :--- | :--- |
-| **[CNN_ban_tay](https://github.com/minhtenlado/CNN_ban_tay)** | Hệ thống nhận diện cử chỉ & đếm ngón tay thời gian thực (0–5) kết hợp mạng CNN tự thiết kế và trích xuất mốc bàn tay MediaPipe. | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-CNN__ban__tay-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/CNN_ban_tay) [![Demo](https://img.shields.io/badge/YouTube-Demo-red?style=flat-square&logo=youtube)](https://youtu.be/jaCTH_Tfm74) |
-| **[EDGE_NODE](https://github.com/minhtenlado/EDGE_NODE)** | Hệ thống OCR tính toán biên trên Raspberry Pi tích hợp ResNet (PyTorch), đồng bộ Firebase thời gian thực và telemetry qua MQTT. | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | [![Repo](https://img.shields.io/badge/Repo-EDGE__NODE-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/EDGE_NODE) |
-| **[face_recognition](https://github.com/minhtenlado/face_recognition)** | Hệ thống phát hiện & nhận dạng khuôn mặt thời gian thực dựa trên trích xuất đặc trưng FaceNet và phân loại KNN. | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-face__recognition-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/face_recognition) |
-| **[robot_2026](https://github.com/minhtenlado/robot_2026)** | Robot Micromouse tự hành tốc độ cao trên Raspberry Pi Pico W sử dụng thuật toán đơn giản hóa đường đi LSRB, Odometry encoder và cảm biến ToF. | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F6821F?style=flat-square&logo=platformio&logoColor=white) ![Pico W](https://img.shields.io/badge/Pico%20W-D10F5A?style=flat-square&logo=raspberrypi&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-robot__2026-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/robot_2026) |
-| **[train_ocr](https://github.com/minhtenlado/train_ocr)** | Hệ thống nhận dạng chữ quang học (OCR) chuyên sâu dựa trên kiến trúc CRNN cải tiến với cơ chế Self-Attention và BiLSTM. | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![CRNN](https://img.shields.io/badge/CRNN-Self--Attention-00599C?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-train__ocr-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/train_ocr) |
-| **[training_ga](https://github.com/minhtenlado/training_ga)** | Giải thuật tiến hóa thần kinh song song (GA + GRU RNN) điều khiển robot Mecanum tự hành trong môi trường Gazebo Harmonic không dùng GPS. | ![ROS 2](https://img.shields.io/badge/ROS%202-Jazzy-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-FF6F00?style=flat-square&logo=gazebo&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) | [![Repo](https://img.shields.io/badge/Repo-training__ga-blue?style=flat-square&logo=github)](https://github.com/minhtenlado/training_ga) |
-
----
-
-### 🌐 Liên Hệ & Mạng Xã Hội
-
-<p align="left">
-  <a href="https://github.com/minhtenlado" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://phanhuynh.id.vn/" target="_blank"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/v%C4%83n-%C4%91%C3%B4/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.facebook.com/04.invisible.IT" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:phanhuynhvando@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
----
-
-### 📊 Thống Kê GitHub
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=minhtenlado&show_icons=true&theme=dark" alt="Thống kê GitHub của minhtenlado" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=minhtenlado&theme=dark" alt="Chuỗi đóng góp GitHub" width="48%" />
-
-  <br/><br/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhtenlado&layout=compact&theme=dark" alt="Ngôn ngữ sử dụng nhiều nhất" width="60%" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-phanhuynh.id.vn-0B7285?style=flat-square&logo=googlechrome&logoColor=white)](https://phanhuynh.id.vn/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v%C4%83n-%C4%91%C3%B4/)
+[![Email](https://img.shields.io/badge/Email-Contact-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:phanhuynhvando@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@minhtenlado-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/minhtenlado)
 
 </div>
 
 ---
 
+## Selected hardware projects · KiCad
+
+Ba dự án PCB điều khiển và kết nối gần đây tập trung vào **STM32, ESP32-C3, thiết kế nhiều lớp, nguồn và giao tiếp ngoại vi**. Các hình dưới đây là **ảnh render từ thiết kế KiCad**, không phải ảnh bo đã được sản xuất.
+
+### 01 · [STM32F407 IoT Gateway — 6-Layer PCB](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
+
+[![STM32F407 IoT Gateway KiCad 3D preview](https://raw.githubusercontent.com/minhtenlado/IoT_Gateway_STM32F407VGTx/main/images/IoT_gateway_STM32F407%281%29.png)](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
+
+**Industrial IoT gateway hardware** sử dụng STM32F407VGTx, thiết kế **PCB 6 lớp** với kết nối Ethernet 10/100 Mbps, ESP32-C3 Wi-Fi, RS485 cách ly, bốn đầu ra relay, SPI Flash và khối đo lường/giám sát.
+
+`STM32F407` · `KiCad 10` · `6-layer PCB` · `Ethernet / RMII` · `Isolated RS485` · `Relay` · `SPI`
+
+**Tài liệu:** Schematic · PCB layout · 3D renders · BOM · Gerber/Drill · Debug-firmware reference  
+**Trạng thái:** Thiết kế PCB / tài liệu đã chuẩn bị; chưa công bố kết quả kiểm thử phần cứng thực tế.  
+[Explore the project →](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
+
+### 02 · [STM32F407VGTx Connect — Wi-Fi & BLE Development Board](https://github.com/minhtenlado/STM32F407VGTx-Connect)
+
+[![STM32F407VGTx Connect KiCad 3D preview](https://raw.githubusercontent.com/minhtenlado/STM32F407VGTx-Connect/main/Images/board_3D%281%29.png)](https://github.com/minhtenlado/STM32F407VGTx-Connect)
+
+**Custom STM32 development board**, PCB **4 lớp**, tích hợp STM32F407, module ESP32-C3 Wi-Fi/Bluetooth LE, USB Type-C, nguồn buck 3.3 V, các header mở rộng và khối **STM32F103 dành cho debug probe dự kiến**.
+
+`STM32F407` · `STM32F103` · `ESP32-C3` · `KiCad 10` · `4-layer PCB` · `USB-C` · `SWD`
+
+**Tài liệu:** Schematic · PCB layout · 3D renders · BOM · Gerber/Drill · Placement data  
+**Trạng thái:** Prototype pending; chức năng debug tích hợp cần xác minh bằng firmware và kiểm thử trên bo thật.  
+[Explore the project →](https://github.com/minhtenlado/STM32F407VGTx-Connect)
+
+### 03 · [ESP32-C3 MINI — 4-Channel Relay & SHT31 Controller](https://github.com/minhtenlado/esp32-4-channel-relays-temp)
+
+[![ESP32-C3 MINI KiCad 3D preview](https://raw.githubusercontent.com/minhtenlado/esp32-4-channel-relays-temp/main/Images/board_3D%281%29.png)](https://github.com/minhtenlado/esp32-4-channel-relays-temp)
+
+**Compact IoT control board**, thiết kế **PCB 2 lớp** với **ESP32-C3-WROOM-02**, bốn relay SPDT dùng mạch kích **PC817 + MMBT3904**, cảm biến nhiệt độ/độ ẩm **SHT31-DIS**, USB Type-C và chân mở rộng UART/GPIO.
+
+`ESP32-C3` · `KiCad` · `2-layer PCB` · `4 relays` · `SHT31 / I²C` · `USB-C` · `Wi-Fi / BLE`
+
+**Tài liệu:** Schematic · PCB layout · 3D renders · BOM / manufacturing exports  
+**Trạng thái:** Đã hoàn thiện hồ sơ thiết kế; chưa có xác nhận kiểm thử đóng cắt tải và an toàn điện trên bo thực tế.  
+[Explore the project →](https://github.com/minhtenlado/esp32-4-channel-relays-temp)
+
+> **Hardware note:** Đối với các thiết kế có relay và điện áp AC, thông số relay không đồng nghĩa với định mức an toàn của toàn bộ PCB. Cần xác minh khoảng cách cách điện, độ rộng đường đồng, bảo vệ nguồn và kết quả thử nghiệm trước khi sử dụng với điện lưới. Mã nguồn **CMSIS-DAP/dap42** trong một số dự án là firmware tham khảo, **không phải ST-LINK/V2 chính hãng**.
+
+---
+
+## AI, computer vision & robotics
+
+| Repository | Engineering focus | Core technologies |
+| :-- | :-- | :-- |
+| **[AutoLabel AI Studio](https://github.com/minhtenlado/autolabel_ai_studio)** | Công cụ hỗ trợ tạo nhãn dữ liệu thị giác máy tính; quy trình detection, review, refinement và xuất nhãn YOLO. | Python, FastAPI, YOLO, Grounding DINO, SAM, SQLite |
+| **[training_ga](https://github.com/minhtenlado/training_ga)** | Huấn luyện và đánh giá thuật toán điều khiển robot trong mô phỏng, dùng giải thuật di truyền và mô hình học sâu. | ROS 2 Jazzy, Gazebo Harmonic, Python, PyTorch |
+| **[robot_2026](https://github.com/minhtenlado/robot_2026)** | Robot Micromouse: tìm đường, cảm biến khoảng cách, điều khiển chuyển động và bám tường. | Embedded C/C++, Raspberry Pi Pico W, PID, ToF |
+| **[EDGE_NODE](https://github.com/minhtenlado/EDGE_NODE)** | Xử lý OCR trên thiết bị biên và tích hợp truyền dữ liệu IoT. | Raspberry Pi, PyTorch, OCR, Firebase, MQTT |
+| **[train_ocr](https://github.com/minhtenlado/train_ocr)** | Thử nghiệm mô hình nhận dạng văn bản dựa trên CRNN và attention. | PyTorch, CRNN, BiLSTM, Computer Vision |
+| **[face_recognition](https://github.com/minhtenlado/face_recognition)** | Pipeline nhận dạng khuôn mặt với đặc trưng embedding và bộ phân loại. | FaceNet, KNN, OpenCV |
+| **[CNN_ban_tay](https://github.com/minhtenlado/CNN_ban_tay)** | Nhận diện cử chỉ bàn tay và đếm ngón tay qua camera. | TensorFlow, MediaPipe, OpenCV |
+
+## Fabricated hardware · NFC energy harvesting
+
+### [ST25DV04KC NFC LED — Battery-Free PCB](https://github.com/minhtenlado/ST25DV04KC-NFC-Energy-Harvesting)
+
+[![Actual fabricated NFC energy-harvesting board](https://raw.githubusercontent.com/minhtenlado/ST25DV04KC-NFC-Energy-Harvesting/main/images/Actual_photo%281%29.jpg)](https://github.com/minhtenlado/ST25DV04KC-NFC-Energy-Harvesting)
+
+**Bo mạch đã gia công, lắp ráp và kiểm thử**: sử dụng chip **ST25DV04KC-JF6L3** cùng anten xoắn ốc tích hợp trên PCB để thu năng lượng từ trường NFC **13.56 MHz** và cấp cho hai LED mà không cần pin hoặc nguồn ngoài. Repository cung cấp dự án KiCad, ảnh thực tế, demo GIF và Gerber.
+
+`ST25DV04KC` · `NFC` · `Energy harvesting` · `PCB antenna` · `KiCad` · `Fabricated & tested`
+
+[View project and live hardware demo →](https://github.com/minhtenlado/ST25DV04KC-NFC-Energy-Harvesting)
+
+---
+
+## Software & web applications
+
+| Repository | Engineering focus | Core technologies |
+| :-- | :-- | :-- |
+| **[web_vando](https://github.com/minhtenlado/web_vando)** | Portfolio và hệ thống quản trị nội dung cho dự án kỹ thuật. | Next.js, React, TypeScript, Tailwind CSS |
+| **[web_traffic](https://github.com/minhtenlado/web_traffic)** | Mã nguồn ứng dụng web giao thông, có lớp dữ liệu và bản đồ; repository hiện chưa có README hướng dẫn riêng. | Next.js, React, TypeScript, Prisma, Leaflet |
+| **[CircuitHub](https://github.com/minhtenlado/CircuitHub)** | AquariumControl: giao diện giám sát và điều khiển bể cá, có chế độ demo và tích hợp Firebase. | Vite, JavaScript, Firebase Realtime Database |
+
+**All repositories:** [Browse the complete GitHub repository list](https://github.com/minhtenlado?tab=repositories)
+
+---
+
+## Engineering toolkit
+
+| Area | Technologies |
+| :-- | :-- |
+| **Embedded hardware & PCB** | KiCad, schematic capture, PCB layout, Gerber, BOM, STM32, ESP32, NFC, Raspberry Pi, SWD, UART, SPI, I²C, RS485, Ethernet |
+| **Firmware & embedded Linux** | C/C++, Python, STM32CubeIDE, STM32CubeMX, PlatformIO, Linux, systemd |
+| **Machine learning & Edge AI** | PyTorch, TensorFlow / TensorFlow Lite, YOLO, OpenCV, Computer Vision |
+| **Robotics & simulation** | ROS 2, Gazebo, PID, path planning, sensor integration |
+| **IoT & applications** | MQTT, Firebase, FastAPI, Git, GitHub |
+
+---
+
+## Current focus
+
+- **Embedded hardware:** Thiết kế PCB nhiều lớp, nguồn ổn định, kết nối MCU, giao tiếp công nghiệp, kiểm tra ERC/DRC và chuẩn bị hồ sơ sản xuất.
+- **Edge AI:** Tối ưu inference và tích hợp dữ liệu AI trên hệ thống nhúng Linux có giới hạn tài nguyên.
+- **Robotics:** Tích hợp cảm biến, điều khiển thời gian thực và kiểm chứng thuật toán từ mô phỏng đến thiết bị thực tế.
+
+## Connect
+
+Open to technical discussions and collaboration on **embedded systems, PCB design, robotics and edge AI**.
+
+**Website:** [phanhuynh.id.vn](https://phanhuynh.id.vn/) · **Email:** [phanhuynhvando@gmail.com](mailto:phanhuynhvando@gmail.com) · **LinkedIn:** [Profile](https://www.linkedin.com/in/v%C4%83n-%C4%91%C3%B4/)
+
 <div align="center">
-  <sub>Thiết kế & Xây dựng với ❤️ bởi <a href="https://github.com/minhtenlado">Phan Huỳnh Văn Đô (minhtenlado)</a></sub>
+  <sub>Designed, documented and developed by <a href="https://github.com/minhtenlado">Phan Huỳnh Văn Đô</a>.</sub>
 </div>
