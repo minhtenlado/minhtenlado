@@ -21,11 +21,11 @@ Thiết kế phần cứng, phát triển firmware và xây dựng các hệ th�
 
 Ba dự án PCB điều khiển và kết nối gần đây tập trung vào **STM32, ESP32-C3, thiết kế nhiều lớp, nguồn và giao tiếp ngoại vi**. Các hình dưới đây là **ảnh render từ thiết kế KiCad**, không phải ảnh bo đã được sản xuất.
 
-### 01 · [STM32F407 IoT Gateway — 6-Layer PCB](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
+### 01 · [STM32F407 IoT Gateway — 4-Layer PCB](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
 
 [![STM32F407 IoT Gateway KiCad 3D preview](https://raw.githubusercontent.com/minhtenlado/IoT_Gateway_STM32F407VGTx/main/images/IoT_gateway_STM32F407%281%29.png)](https://github.com/minhtenlado/IoT_Gateway_STM32F407VGTx)
 
-**Industrial IoT gateway hardware** sử dụng STM32F407VGTx, thiết kế **PCB 6 lớp** với kết nối Ethernet 10/100 Mbps, ESP32-C3 Wi-Fi, RS485 cách ly, bốn đầu ra relay, SPI Flash và khối đo lường/giám sát.
+**Industrial IoT gateway hardware** sử dụng STM32F407VGTx, thiết kế **PCB 4 lớp** với kết nối Ethernet 10/100 Mbps, ESP32-C3 Wi-Fi, RS485 cách ly, bốn đầu ra relay, SPI Flash và khối đo lường/giám sát.
 
 `STM32F407` · `KiCad 10` · `6-layer PCB` · `Ethernet / RMII` · `Isolated RS485` · `Relay` · `SPI`
 
